@@ -1,7 +1,7 @@
 package dungeon
 
 import (
-	"github.com/derekwaters/dungeondelver/internal/framework"
+	"github.com/derekwaters/pixelframework"
 	"github.com/gopxl/pixel/v2/backends/opengl"
 	"golang.org/x/image/colornames"
 )
@@ -10,13 +10,17 @@ import (
 type DungeonRoomScene struct {
 }
 
-func (scene DungeonRoomScene) Init(game *framework.PixelGameController) {
+func (scene DungeonRoomScene) Init(game *pixelframework.PixelGameController) {
 	
 }
 
-func (scene DungeonRoomScene) Render(game *framework.PixelGameController, win *opengl.Window, dt float64) {
+func (scene DungeonRoomScene) Render(game *pixelframework.PixelGameController, win *opengl.Window, dt float64) {
 	win.Clear(colornames.Green)
 }
 
-func (scene DungeonRoomScene) HandleKey(game *framework.PixelGameController, win *opengl.Window, dt float64) {
+func (scene DungeonRoomScene) HandleKey(game *pixelframework.PixelGameController, win *opengl.Window, dt float64) {
+}
+
+func (scene DungeonRoomScene) OnShowScene(game *pixelframework.PixelGameController) {
+	
 }

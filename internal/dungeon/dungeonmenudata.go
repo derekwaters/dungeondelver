@@ -1,17 +1,17 @@
 package dungeon
 
 import (
-	"github.com/derekwaters/dungeondelver/internal/framework"
+	"github.com/derekwaters/pixelframework"
 	"golang.org/x/image/colornames"
 )
 
-func NewDungeonMenuData(controller *framework.PixelGameController) framework.PixelMenuData {
-	options := []framework.PixelMenuSelection{
-		framework.PixelMenuSelection_NewGame,
-		framework.PixelMenuSelection_About,
-		framework.PixelMenuSelection_Quit,
+func NewDungeonMenuData(controller *pixelframework.PixelGameController) pixelframework.PixelMenuData {
+	options := []pixelframework.PixelMenuSelection{
+		pixelframework.PixelMenuSelection_NewGame,
+		pixelframework.PixelMenuSelection_About,
+		pixelframework.PixelMenuSelection_Quit,
 	}
-	data := framework.PixelMenuData{
+	data := pixelframework.PixelMenuData{
 		BackgroundColor: colornames.Midnightblue,
 		MenuTextColor: colornames.Darkred,
 		BackgroundImageTag: "menubg",

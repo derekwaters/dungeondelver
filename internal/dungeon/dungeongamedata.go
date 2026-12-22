@@ -2,22 +2,22 @@ package dungeon
 
 import (
 	"github.com/gopxl/pixel/v2"
-	"github.com/derekwaters/dungeondelver/internal/framework"
+	"github.com/derekwaters/pixelframework"
 )
 
 type DungeonGameData struct {
 	score			int
 }
 
-func (game DungeonGameData) Init(controller *framework.PixelGameController) {
+func (game DungeonGameData) Init(controller *pixelframework.PixelGameController) {
 	controller.Log("--- Initialising Dungeon ---")
 	// Load Resources
 	controller.Resources.AddFont("menu", "resources/fonts/ancient-modern-tales.ttf", 60)
 	controller.Resources.AddFont("menutitle", "resources/fonts/ancient-modern-tales.ttf", 100)
-	controller.Resources.AddPicture("menubg", "resources/pictures/menubg.jpg")
+	controller.Resources.AddPicture("menubg", "resources/pictures/menubg.jpg", false)
 	// Create Scenes
 	menuData := NewDungeonMenuData(controller)
-	menuScene := framework.NewPixelMenuScene(menuData)
+	menuScene := pixelframework.NewPixelMenuScene(menuData)
 	var debugScene DungeonDebugScene
 	var roomScene DungeonRoomScene
 	controller.AddScene("menu", &menuScene)
